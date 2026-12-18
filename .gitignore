@@ -1,0 +1,4 @@
+.env
+turns/
+__pycache__/
+*.mp4
